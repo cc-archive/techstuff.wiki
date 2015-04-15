@@ -1,4 +1,12 @@
-We use [Salt](http://saltstack.com/) to configure our servers.
+We use the salt [Salt](http://saltstack.com/) system to configure our servers.
+
+A quick introduction to Salt can be found here:
+
+http://docs.saltstack.com/en/latest/topics/tutorials/walkthrough.html
+
+The comprehensive tutorials are here:
+
+http://docs.saltstack.com/en/latest/topics/tutorials/index.html
 
 # The Salt Master
 
