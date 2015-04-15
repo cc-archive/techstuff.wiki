@@ -27,13 +27,13 @@ To create a new user, copy another user file and change:
 * The encrypted password.
 * The ssh key value. This is the user's public key, e.g. cat ~/.ssh/id_rsa.pub
 
-## Software
+### Software
 
 Software packages such as the web and ssh daemons have their own .sls files in /srv/salt/ .
 
 They may also have additional config files in /srv/salt that are to be copied onto machines that support them by Salt.
 
-## Machines
+### Machines
 
 Machines are described in /srv/salt/top.sls .
 
@@ -56,18 +56,6 @@ e.g.:
 #### All Machines
 
     salt '*' state hightstate
-
-## Upgrading Salt
-
-If it is decided that we should upgrade to a new version of Salt, the following commands should be run on the Salt Master:
-
-    sudo apt-get update
-    sudo apt-get install salt-master
-    
-    salt '*' cmd.run "apt-get update"
-    sudo salt '*' pkg.install salt-minion
-    sudo salt '*' service.restart salt-minion
-    sudo salt '*' test.version```
 
 # Salt Minions
 
@@ -109,3 +97,15 @@ But remember that this will add all pending keys, so do make sure that all the k
 When you add new minions, or if you want to check the state of all minions quickly, just run:
 
     salt '*' test.ping
+
+# Upgrading Salt
+
+If it is decided that we should upgrade to a new version of Salt, the following commands should be run on the Salt Master:
+
+    sudo apt-get update
+    sudo apt-get install salt-master
+    
+    salt '*' cmd.run "apt-get update"
+    sudo salt '*' pkg.install salt-minion
+    sudo salt '*' service.restart salt-minion
+    sudo salt '*' test.version```
