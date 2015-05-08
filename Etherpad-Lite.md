@@ -4,7 +4,9 @@ Ethepad is a Node application, which we'll use with a MariaDB database. We'll th
 
 We assume that you are using Debian Jessie and systemd. This requires the following dependencies:
 
+```
 apt-get install apache2 apache2-dev mariadb-server nodejs npm mod_auth_cas varnish pound
+```
 
 # Etherpad
 
