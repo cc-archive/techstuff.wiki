@@ -282,6 +282,13 @@ ListenHTTPS
     End
 End
 
+ListenHTTP
+    Address 213.138.111.147
+    Port    80
+    Service
+        Redirect "https://pad.creativecommons.org/"
+    End
+End
 ```
 
 Then make sure Pound knows you are serious about running it by editing /etc/default/pound , then start pound:
