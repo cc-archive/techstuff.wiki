@@ -34,7 +34,8 @@ To add content, use the project's version of paster (see FIXME: better workaroun
 Remove , IImageScaleTraversable from Interface class definitions
 
 e.g.:
-       class IProgram(model.Schema , IImageScaleTraversable):  
+
+       class IProgram(model.Schema , IImageScaleTraversable):
     -> class IProgram(model.Schema):
 
 Don't remove    from plone.dexterity.content import Container  
