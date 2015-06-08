@@ -10,7 +10,7 @@ http://docs.saltstack.com/en/latest/topics/tutorials/index.html
 
 # The Salt Master
 
-The salt master is ${ADD_MACHINE_NAME_HERE}.
+The salt master is `salt.creativecommons.org`
 
 You need root permission to run salt tools or change the configuration files.
 
