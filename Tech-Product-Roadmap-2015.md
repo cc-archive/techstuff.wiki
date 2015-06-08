@@ -3,43 +3,6 @@
 Creative Commons technology needs a refresh. This document sets out our plans to revisit our technology efforts.
 
 
-## Our Development Methodology
-* Create GitHub project
-* Create skeleton PHP project.
-* Gather organizational objectives & stakeholder requirements (e.g. grant funders) -> translate into project requirements -> create design to satisfy requirements.
-* Sketch out technical structure and interface requirements.
-* Propose to stakeholders and community.
-* Incorporate feedback, rinse, repeat.
-
-
-## Objectives
-
-### Streamlined (“one click”) CC licensing process.
-* Part of Chooser work.
-
-### CC Analytics.
-* Part of Chooser work.
-
-### Improved search of all CC licensed works.
-* Same as now, we marshal queries to other APIs. e.g. forward individual searches to flickr api, cache in Redis.
-* Faster, more useful.
-* Easier to extend & scale.
-
-### User data analytics.
-* @mattl suggests we extend GUID for this.
-* Your license button could be: https://licensebuttons.net/g/5FFADB6D-60F7-4FD4-90DA-E903D0053A06-5E252258-8180-457C-8E58-526E03F60CF0/ Which returns JSON-LD, png, ascii, etc.
-
-### Improved Buttons
-* Graphic design refresh.
-* Added functionality.
-* ASCII art CC license buttons plz.
-* 3D buttons for 3D printing, games etc.
-
-### OER Registry upgrade.
-* Project started.
-* Streamlined licensing workflows for large-scale open licensing to support open policies.
-* Need to scope. Include in chooser work (“Do you want to bulk license work?”)? Some sort of CSV import? Or simply produce tools to use the API?
-
 
 # Schedule
 
@@ -224,3 +187,42 @@ Creative Commons technology needs a refresh. This document sets out our plans to
 ### License Chooser
 * Aggregation and presentation of analytics for CC
 * Social drivers/virality (invitations a la Basecamp)
+
+
+
+## Our Development Methodology
+* Create GitHub project
+* Create skeleton PHP project.
+* Gather organizational objectives & stakeholder requirements (e.g. grant funders) -> translate into project requirements -> create design to satisfy requirements.
+* Sketch out technical structure and interface requirements.
+* Propose to stakeholders and community.
+* Incorporate feedback, rinse, repeat.
+
+
+## Objectives
+
+### Streamlined (“one click”) CC licensing process.
+* Part of Chooser work.
+
+### CC Analytics.
+* Part of Chooser work.
+
+### Improved search of all CC licensed works.
+* Same as now, we marshal queries to other APIs. e.g. forward individual searches to flickr api, cache in Redis.
+* Faster, more useful.
+* Easier to extend & scale.
+
+### User data analytics.
+* @mattl suggests we extend GUID for this.
+* Your license button could be: https://licensebuttons.net/g/5FFADB6D-60F7-4FD4-90DA-E903D0053A06-5E252258-8180-457C-8E58-526E03F60CF0/ Which returns JSON-LD, png, ascii, etc.
+
+### Improved Buttons
+* Graphic design refresh.
+* Added functionality.
+* ASCII art CC license buttons plz.
+* 3D buttons for 3D printing, games etc.
+
+### OER Registry upgrade.
+* Project started.
+* Streamlined licensing workflows for large-scale open licensing to support open policies.
+* Need to scope. Include in chooser work (“Do you want to bulk license work?”)? Some sort of CSV import? Or simply produce tools to use the API?
