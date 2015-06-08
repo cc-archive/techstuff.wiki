@@ -1,3 +1,20 @@
+Installing Plone
+================
+
+There aren't any Debian packages. So we install using the unified installer.
+
+Download:
+
+https://plone.org/products/plone/releases/4.3.6
+
+And install for development:
+
+http://docs.plone.org/manage/installing/installation.html#installing-plone-using-the-unified-unix-installer
+
+Or for release:
+
+http://docs.plone.org/manage/deploying/index.html
+
 To Create A Dexterity Project
 =============================
 
