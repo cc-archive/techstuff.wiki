@@ -2,7 +2,15 @@
 
 Creative Commons technology needs a refresh. This document sets out our plans to revisit our technology efforts.
 
+# Overview
 
+At the end of 2014, Creative Commons approved a four point strategy with the following objectives: growing the commons, building a movement, advancing policy and advocacy, and ensuring our sustainability. This roadmap turns that strategy into concrete action in the form of software development and technical infrastructure projects.
+
+Our priorities are to lead the development of tools to support CC’s strategic objectives, to renew and revitalise CC’s existing systems, and to support CC’s staff and affiliates as they also pursue these objectives. In order to do this we need input and support from CC’s affiliates, supporters and partners in the wider community.
+
+To grow the commons we are enhancing CC licensing and search tools. To help in building a movement we are supporting affiliates with new sites and improved translation. To support the advancement of policy and advocacy we are building a new OER registry and incorporating tools to support advocacy staff and affiliates in their efforts. And to ensure our sustainability we are updating CC’s long-standing technical infrastructure and building tools to support evidence-based decision making with licensing metrics.
+
+We welcome feedback and questions about this roadmap from CC’s network of affiliates and supporters, from domain experts and from the general public.
 
 # Schedule
 
