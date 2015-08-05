@@ -19,23 +19,23 @@ We welcome feedback and questions about this roadmap from CC’s network of affi
 
 ### Website
 * Package logos/buttons for web dev (make Bower/npm/composer installable?).
-* Incorporate Trilogy Interactive changes
-* Improve key high traffic pages. Front page, donate, change.
-* Website enhancements: homepage.
-* Update CC font to include all logos
+* ~~Incorporate Trilogy Interactive changes~~
+* ~~Improve key high traffic pages. Front page~~, donate, change.
+* ~~Website enhancements: homepage.~~
+* ~~Update CC font to include all logos~~
 
 ### CC Wiki
-* Migrate wiki content to a new wiki
-* New wiki supports CCID
+* ~~Migrate wiki content to a new wiki~~
+* ~~New wiki supports CCID~~
 
 ### Board wiki
-* Work with Mari to get board wiki operational
+* ~~Work with Mari to get board wiki operational~~
 
 ### Infrastructure
-* Get all machines on Salt
+* ~~Get all machines on Salt~~
 * Build a spreadsheet of all SSL certs with expiration dates
-* Update most machines to new SSL wildcard
-* Initial steps on a CC ‘dashboard’
+* ~~Update most machines to new SSL wildcard~~
+* ~~Initial steps on a CC ‘dashboard’~~
 * Build a plan for handling affiliate websites/domains/tech/SSL
 
 ### CCID
@@ -44,9 +44,10 @@ We welcome feedback and questions about this roadmap from CC’s network of affi
 * Dashboard can check for accounts and reset passwords.
 
 ### The List
-* Scope Consumer MVP. Fundraising.
-* Anonymous logins
-* Gratitude
+* ~~Scope Consumer MVP.~~
+* Fundraising
+* ~~Anonymous logins~~
+* ~~Gratitude~~
 
 ### Chooser
 * Mobile-friendly/mobile-first mockup.
@@ -55,7 +56,7 @@ We welcome feedback and questions about this roadmap from CC’s network of affi
 * UI: “Wizard” design, links to tutorials, example media, shortcut for the experienced. Like The List app introduction/signup.
 * Attempt at integrating this into QDP.
 * Initiate community review process for changes. Identify the challenges, create mockups of drafts, give people something to react to.
-* PD-JX Mark Mockup (July 13th deadline)
+* ~~PD-JX Mark Mockup (July 13th deadline)~~
 
 ### OER Registry
 * Initial discussion with community
@@ -67,9 +68,9 @@ We welcome feedback and questions about this roadmap from CC’s network of affi
 * Reactivate our WP Plugin account
 
 ### Open Policy Registry
-* openpolicyregistry.org
-* put up a page
-* collect email addresses?
+* ~~openpolicyregistry.org~~
+* ~~put up a page~~
+* ~~collect email addresses?~~
 
 
 ## Q3 2015 (July - September)
