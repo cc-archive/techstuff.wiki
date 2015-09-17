@@ -14,13 +14,13 @@ and follow the instructions in `./third-party`.
 
 Patch:
 
-   emacs XMPFiles/source/FormatSupport/WAVE/WAVEReconcile.cpp
-   // For memcmp and memcpy
-   # include <string.h>   
+    emacs XMPFiles/source/FormatSupport/WAVE/WAVEReconcile.cpp
+    // For memcmp and memcpy
+    # include <string.h>   
 
-   emacs ../XMPFiles/source/NativeMetadataSupport/ValueObject.h
-   // For memcmp and memcpy
-   # include <string.h>
+    emacs ../XMPFiles/source/NativeMetadataSupport/ValueObject.h
+    // For memcmp and memcpy
+    # include <string.h>
 
 # Build
 
