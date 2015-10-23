@@ -18,7 +18,7 @@ We welcome feedback and questions about this roadmap from CC’s network of affi
 ## Q2 2015 (May/June)
 
 ### Website
-* Package logos/buttons for web dev (make Bower/npm/composer installable?).
+* ~~Package logos/buttons for web dev (make Bower/npm/composer installable?).~~ - No, people should link to them.
 * ~~Incorporate Trilogy Interactive changes~~
 * ~~Improve key high traffic pages. Front page~~, donate, change.
 * ~~Website enhancements: homepage.~~
